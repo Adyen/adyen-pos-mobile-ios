@@ -15,23 +15,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdyenPOSTEST",
-            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.23.0/Test/AdyenPOS.xcframework.zip",
-            checksum: "125e94be6fd8b995b818ddd79bc2f25f195047ebf73703f601c6809a1b4cb060"
+            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.24.0/Test/AdyenPOS.xcframework.zip",
+            checksum: "cd5b507a6bd2ad66ba029598051ef4e8c4d27459ccb6c20151e8790109205e5e"
         ),
         .binaryTarget(
             name: "ADYPOSTEST",
-            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.23.0/Test/ADYPOS.xcframework.zip",
-            checksum: "826dff67bb492818ab7a61c48f08bc75217c1ffbd4129c7d241989d90ad1ec0b"
+            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.24.0/Test/ADYPOS.xcframework.zip",
+            checksum: "804301926a23e500e9cac5138cd30687e55bd2d972427e6b4346b9ab12dac2e7"
         ),
         .binaryTarget(
             name: "AdyenPOSLIVE",
-            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.23.0/Live/AdyenPOS.xcframework.zip",
-            checksum: "fdb9940e034c115295ff58ab925986b225398fb9f1c6c1cc7bb4880fb7c07d25"
+            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.24.0/Live/AdyenPOS.xcframework.zip",
+            checksum: "569a14c5fa2b54bd37b5128acb33a8d9590930e750ceb8aa43c3a10641237818"
         ),
         .binaryTarget(
             name: "ADYPOSLIVE",
-            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.23.0/Live/ADYPOS.xcframework.zip",
-            checksum: "94323a55a81875c069746407ab7080adac88f520afaf0799e374deb0a3e488dc"
+            url: "https://pos-mobile.cdn.adyen.com/adyen-pos-ios/3.24.0/Live/ADYPOS.xcframework.zip",
+            checksum: "b651d17b08cde83f17fa92e2c6bcac3037a3b2e57271a576d9ffb6808835bfff"
         )
     ]
 )
